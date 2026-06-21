@@ -1,19 +1,12 @@
-//
-//  ContentView.swift
-//  GitPractice
-//
-//  Created by Amy Liang on 6/21/26.
-//
-
 import SwiftUI
 
 struct ContentView: View {
     var body: some View {
         VStack {
-            Image(systemName: "globe")
-                .imageScale(.large)
-                .foregroundStyle(.tint)
-            Text("Hello, world!")
+            Text("Git Practice App")
+                .font(.title)
+            Text("Built by Amy")
+                .font(.headline)
         }
         .padding()
     }
